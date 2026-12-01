@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A dedicated doctor you can trust. Book your appointment today.">
+  <title>Doctor — Healthcare you can trust</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="site-shell">
+    <header class="header">
+      <a class="logo" href="#" aria-label="Doctor home">Doctor<span class="logo-plus">+</span></a>
+      <nav class="navigation" aria-label="Main navigation">
+        <a class="active" href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="button header-button" href="#contact"><span class="chat-icon" aria-hidden="true"></span>Book Now</a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <section class="hero" id="about">
+      <div class="hero-copy">
+        <p class="eyebrow">Dr. Matthew Anderson</p>
+        <h1>A dedicated doctor<br>you can trust</h1>
+        <p class="description">Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br class="desktop-break">
+          Elementum eget vel, nunc nulla feugiat. Metus ut.</p>
+        <a class="button appointment-button" href="#contact"><span class="chat-icon" aria-hidden="true"></span>Book an appointment</a>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/doctors.png" alt="Two friendly doctors wearing white coats">
+      </div>
+    </section>
+
+    <section class="features" id="services" aria-label="Our advantages">
+      <article class="feature-card">
+        <svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="14" fill="none" stroke="currentColor" stroke-width="2.7"/><path d="M18 8v11l7 4" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round"/></svg>
+        <div><h2>24 hour service</h2><p>Lorem ipsum dolor sit amet,<br>consectetur adipiscing elit.</p></div>
+      </article>
+      <article class="feature-card">
+        <svg viewBox="0 0 36 36" aria-hidden="true"><path d="M30 17v2a12 12 0 1 1-7-10.95" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round"/><path d="m12 17 5 5L31 8" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div><h2>8 years of experience</h2><p>Lorem ipsum dolor sit amet, con<br>sectetur adipiscing elit.</p></div>
+      </article>
+      <article class="feature-card">
+        <svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="14" fill="none" stroke="currentColor" stroke-width="2.7"/><path d="M18 10v16M10 18h16" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/></svg>
+        <div><h2>High quality care</h2><p>Lorem ipsum dolor sit amet,<br>consectetur adipiscing.</p></div>
+      </article>
+    </section>
+    <footer id="contact" class="footer">Your health is our priority.</footer>
+  </main>
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.navigation');
+    toggle.addEventListener('click', () => {
+      const opened = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(opened));
+    });
+  </script>
+</body>
+</html>
